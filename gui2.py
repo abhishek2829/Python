@@ -20,6 +20,6 @@ while True:
             todos.append(new_todo)
             functions.write_todos(todos)
 
-
-
+window.read()
+print("Hello")
 window.close()
