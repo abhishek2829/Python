@@ -21,5 +21,5 @@ while True:
             functions.write_todos(todos)
 
 window.read()
-print("Hello")
+print("Hellooooooooooo")
 window.close()
